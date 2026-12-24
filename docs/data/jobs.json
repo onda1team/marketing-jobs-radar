@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 13:06 KST",
-  "updated_iso": "2026-12-23T13:06:27.590189+09:00",
+  "updated_at": "2026-12-24 13:12 KST",
+  "updated_iso": "2026-12-24T13:12:14.314724+09:00",
   "target_regions": [
     "천안",
     "아산",
@@ -8,19 +8,20 @@
     "안성",
     "오산"
   ],
-  "total": 32,
-  "salary_disclosed_count": 14,
+  "total": 61,
+  "salary_disclosed_count": 20,
   "top_salary_manwon": 5000,
-  "avg_salary_manwon": 3501,
+  "avg_salary_manwon": 3355,
   "region_counts": {
-    "천안": 16,
-    "아산": 5,
-    "평택": 5,
-    "안성": 4,
-    "오산": 3
+    "천안": 20,
+    "아산": 11,
+    "평택": 14,
+    "안성": 9,
+    "오산": 14
   },
   "platform_counts": {
-    "잡코리아": 31,
+    "잡코리아": 28,
+    "사람인": 32,
     "인크루트": 1
   },
   "platform_errors": {},
@@ -161,6 +162,36 @@
       "job_id": "219148420c0e"
     },
     {
+      "platform": "사람인",
+      "title": "[오산점] 골프샵 판매/블로그 마케팅 운영 채용 (판매장려금)",
+      "company": "(주)골프프렌드",
+      "location": "경기전체 , 오산시 , 용인시 기흥구 , 평택시 , 화성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843878&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "평택",
+        "오산"
+      ],
+      "salary_raw": "3,620 만원",
+      "salary_display": "연 3,620만원",
+      "salary_annual_manwon": 3620,
+      "salary_min_manwon": 3620,
+      "salary_max_manwon": 3620,
+      "experience": "경력무관",
+      "employment_type": "정규직·계약직",
+      "deadline": "~ 12/31(목)",
+      "tags": [
+        "블로그마케팅",
+        "SNS마케팅",
+        "온라인마케팅",
+        "브랜드마케팅",
+        "마케팅기획"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "8f196d53e589"
+    },
+    {
       "platform": "잡코리아",
       "title": "[오산점] 판매 · 매장 블로그 콘텐츠 운영 담당 채용",
       "company": "㈜골프프렌드 오산점",
@@ -244,30 +275,62 @@
       "job_id": "496f7722a387"
     },
     {
-      "platform": "잡코리아",
-      "title": "SNS 콘텐츠 마케팅 담당자 채용 (기획·촬영·편집·채널 운영)",
-      "company": "한국코팅",
-      "location": "충남 아산시",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515814",
+      "platform": "사람인",
+      "title": "오피스토이몰 SNS 홍보·콘텐츠 제작 담당자 정규직 모집",
+      "company": "오피스토이몰",
+      "location": "충남 천안시 동남구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55765587&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
       "regions": [
-        "아산"
+        "천안"
       ],
-      "salary_raw": "연봉 ~3,000만원",
-      "salary_display": "연 3,000만원",
-      "salary_annual_manwon": 3000,
-      "salary_min_manwon": 3000,
-      "salary_max_manwon": 3000,
+      "salary_raw": "255 만원",
+      "salary_display": "연 3,060만원 (월 255만원)",
+      "salary_annual_manwon": 3060,
+      "salary_min_manwon": 3060,
+      "salary_max_manwon": 3060,
       "experience": "경력무관",
-      "employment_type": "",
-      "deadline": "",
+      "employment_type": "정규직·계약직",
+      "deadline": "~ 02/04(목)",
       "tags": [
-        "금속·재료·자재",
-        "콘텐츠마케터"
+        "마케팅기획",
+        "캐셔",
+        "고객응대",
+        "SNS",
+        "행사기획"
       ],
       "company_rating": null,
       "is_core_marketing": true,
       "posted_at": "",
-      "job_id": "4916eca5d176"
+      "job_id": "a51cb1931fef"
+    },
+    {
+      "platform": "사람인",
+      "title": "마케팅 팀원 추가 모집",
+      "company": "어업회사법인 백두수산(주)",
+      "location": "경기 평택시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55877546&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "평택"
+      ],
+      "salary_raw": "250 만원",
+      "salary_display": "연 3,000만원 (월 250만원)",
+      "salary_annual_manwon": 3000,
+      "salary_min_manwon": 3000,
+      "salary_max_manwon": 3000,
+      "experience": "경력무관",
+      "employment_type": "정규직·아르바이트",
+      "deadline": "~ 02/16(화)",
+      "tags": [
+        "블로그마케팅",
+        "온라인마케팅",
+        "오프라인마케팅",
+        "브랜드마케팅",
+        "마케팅기획"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "fe2440c23551"
     },
     {
       "platform": "잡코리아",
@@ -296,6 +359,64 @@
       "job_id": "d5be52050ace"
     },
     {
+      "platform": "사람인",
+      "title": "SNS 콘텐츠 마케팅 담당자 채용 (기획·촬영·편집·채널 운영)",
+      "company": "(주)한국코팅",
+      "location": "충남 아산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55521508&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "아산"
+      ],
+      "salary_raw": "3,000 만원",
+      "salary_display": "연 3,000만원",
+      "salary_annual_manwon": 3000,
+      "salary_min_manwon": 3000,
+      "salary_max_manwon": 3000,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 01/08(금)",
+      "tags": [
+        "SNS마케팅",
+        "마케팅전략",
+        "마케팅",
+        "콘텐츠마케팅",
+        "마케팅기획"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "1368c86db918"
+    },
+    {
+      "platform": "사람인",
+      "title": "천안·아산 학교급식 식품 마케팅·영업 및 홍보 담당",
+      "company": "푸드앤푸드 천안",
+      "location": "충남 천안시 서북구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55630203&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "천안"
+      ],
+      "salary_raw": "2,900 만원",
+      "salary_display": "연 2,900만원",
+      "salary_annual_manwon": 2900,
+      "salary_min_manwon": 2900,
+      "salary_max_manwon": 2900,
+      "experience": "신입",
+      "employment_type": "정규직·프리랜서",
+      "deadline": "채용시",
+      "tags": [
+        "마케팅",
+        "오프라인마케팅",
+        "브랜드마케팅",
+        "홍보",
+        "판매"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "de11eb70d843"
+    },
+    {
       "platform": "잡코리아",
       "title": "블로그,인스타,영상편집,마케팅관련",
       "company": "솔라가드프리미엄 테크니컬센터",
@@ -320,6 +441,65 @@
       "is_core_marketing": true,
       "posted_at": "",
       "job_id": "ec7f7ede01d3"
+    },
+    {
+      "platform": "사람인",
+      "title": "온라인 마케팅팀 관리 업무 (프리랜서 지원불가)",
+      "company": "(주)지오솔라에너지",
+      "location": "충남전체 , 아산시 , 천안시 동남구 , 천안시 서북구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55516719&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "천안",
+        "아산"
+      ],
+      "salary_raw": "230 만원",
+      "salary_display": "연 2,760만원 (월 230만원)",
+      "salary_annual_manwon": 2760,
+      "salary_min_manwon": 2760,
+      "salary_max_manwon": 2760,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 01/08(금)",
+      "tags": [
+        "마케팅기획",
+        "SNS마케팅",
+        "브랜드마케팅",
+        "사무보조",
+        "전기설비"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "7e39e5a29580"
+    },
+    {
+      "platform": "사람인",
+      "title": "(주)네이피 [수출기획팀] 채용 (경력직 우대)",
+      "company": "(주)네이피",
+      "location": "충남 천안시 서북구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55746433&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=f332832f-ab5c-4e47-9a90-539ef6f3e59e",
+      "regions": [
+        "천안"
+      ],
+      "salary_raw": "230 만원",
+      "salary_display": "연 2,760만원 (월 230만원)",
+      "salary_annual_manwon": 2760,
+      "salary_min_manwon": 2760,
+      "salary_max_manwon": 2760,
+      "experience": "경력무관",
+      "employment_type": "계약직",
+      "deadline": "~ 01/02(토)",
+      "tags": [
+        "마케팅",
+        "무역거래",
+        "Excel",
+        "문서작성",
+        "PowerPoint"
+      ],
+      "company_rating": null,
+      "is_core_marketing": false,
+      "posted_at": "",
+      "job_id": "04b5f20e6d3c"
     },
     {
       "platform": "잡코리아",
@@ -459,6 +639,63 @@
       "job_id": "8211a2105763"
     },
     {
+      "platform": "사람인",
+      "title": "헤드코메탈스코리아 글로벌 마케팅·콘텐츠 제작 담당자",
+      "company": "헤드코메탈스코리아(유)",
+      "location": "경기 안성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55878764&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=8f250db6-e990-47e5-ad1e-9aa2f911501a",
+      "regions": [
+        "안성"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 02/16(화)",
+      "tags": [
+        "SNS마케팅",
+        "글로벌마케팅",
+        "카탈로그",
+        "금속"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "a05f368b8a1c"
+    },
+    {
+      "platform": "사람인",
+      "title": "[쿠팡CFS] 경기권역 HR 마케팅 채용담당자 모집 (동탄센터 근무)",
+      "company": "쿠팡풀필먼트서비스(유)",
+      "location": "서울전체 , 경기 수원시 , 오산시 , 용인시 , 화성시 , 화성시 동탄구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55878460&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%98%A4%EC%82%B0&searchType=search&paid_fl=n&search_uuid=5c1188ee-ba55-4c42-a4ac-9d6faede5cc6",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "계약직",
+      "deadline": "~ 01/17(일)",
+      "tags": [
+        "채용담당자",
+        "사무직",
+        "Excel",
+        "인력관리",
+        "인재발굴"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "afa8dfe8f3db"
+    },
+    {
       "platform": "잡코리아",
       "title": "㈜이레마케팅 천안관리본부",
       "company": "충남 천안시",
@@ -483,6 +720,119 @@
       "is_core_marketing": true,
       "posted_at": "",
       "job_id": "7ddc2553619b"
+    },
+    {
+      "platform": "사람인",
+      "title": "[EAS PLATFORM] 마케팅팀 직원 채용 공고",
+      "company": "이에이에스플랫폼",
+      "location": "경기 안성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742318&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "안성"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 01/02(토)",
+      "tags": [
+        "SNS마케팅",
+        "마케팅",
+        "시장조사",
+        "자동차"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "1589982abb9b"
+    },
+    {
+      "platform": "사람인",
+      "title": "우성이엔디(주) 해외마케팅 팀장 경력 채용",
+      "company": "우성이엔디(주)",
+      "location": "경기 오산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880596&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=8f250db6-e990-47e5-ad1e-9aa2f911501a",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "연봉상승률 10% 이상",
+      "salary_display": "연봉상승률 10% 이상",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력10년↑",
+      "employment_type": "정규직",
+      "deadline": "채용시",
+      "tags": [
+        "마케팅기획",
+        "영업마케팅",
+        "LCD"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "ec4f950e7a0d"
+    },
+    {
+      "platform": "사람인",
+      "title": "병원 경영지원 - 병원 지원 관리, 마케팅, 경영지원",
+      "company": "연세뉴치과",
+      "location": "충남 아산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55818192&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "아산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 01/10(일)",
+      "tags": [
+        "블로그마케팅",
+        "마케팅",
+        "병원마케팅",
+        "기업홍보",
+        "검색광고"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "c4c70e2c4906"
+    },
+    {
+      "platform": "사람인",
+      "title": "애드프로컴퍼니에서 퍼포먼스 마케터를 찾고 있어요",
+      "company": "애드프로컴퍼니",
+      "location": "경기 오산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55736246&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=8f250db6-e990-47e5-ad1e-9aa2f911501a",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 01/01(금)",
+      "tags": [
+        "퍼포먼스마케팅",
+        "광고마케팅",
+        "마케팅기획",
+        "광고캠페인",
+        "통계/분석"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "4b31e87c11dc"
     },
     {
       "platform": "잡코리아",
@@ -511,6 +861,35 @@
       "job_id": "c185a5955d65"
     },
     {
+      "platform": "사람인",
+      "title": "수려한한방병원 마케팅 CRM 담당자 채용 공고",
+      "company": "수려한한방병원",
+      "location": "경기 오산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55722872&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%98%A4%EC%82%B0&searchType=search&paid_fl=n&search_uuid=5c1188ee-ba55-4c42-a4ac-9d6faede5cc6",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 12/31(목)",
+      "tags": [
+        "마케팅전략",
+        "마케팅",
+        "병원마케팅",
+        "마케팅기획",
+        "한방병원"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "69c9e5276bd4"
+    },
+    {
       "platform": "잡코리아",
       "title": "카페마케팅 홍보관리 및 디자인 전반적인 업무",
       "company": "매직",
@@ -537,6 +916,91 @@
       "is_core_marketing": true,
       "posted_at": "",
       "job_id": "6a5bade9a3be"
+    },
+    {
+      "platform": "잡코리아",
+      "title": "영업관리(고객상담업무) 및 마케팅 홍보 업무 모집",
+      "company": "매직",
+      "location": "충남 천안시",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50589375",
+      "regions": [
+        "천안"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "",
+      "deadline": "",
+      "tags": [
+        "웨딩·상조·이벤트",
+        "온라인마케터",
+        "콘텐츠마케터",
+        "인바운드상담원"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "306a8aa280d8"
+    },
+    {
+      "platform": "사람인",
+      "title": "디깅코리아ㅣ브랜드 마케터 모집합니다.",
+      "company": "디깅코리아",
+      "location": "경기 오산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55879598&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력",
+      "employment_type": "정규직",
+      "deadline": "~ 02/16(화)",
+      "tags": [
+        "브랜드마케팅",
+        "광고마케팅",
+        "콘텐츠기획",
+        "콘텐츠에디터",
+        "컨설팅"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "ea78c640879d"
+    },
+    {
+      "platform": "사람인",
+      "title": "농업회사법인(주)와이제이푸드에서 온라인 MD·마케터를 찾고 있어요",
+      "company": "농업회사법인(주)와이제이푸드",
+      "location": "경기 평택시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55876371&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%88%EC%84%B1&searchType=search&paid_fl=n&search_uuid=0d1fe13d-c173-4785-9571-051020fcd5bd",
+      "regions": [
+        "평택"
+      ],
+      "salary_raw": "연봉상승률 10% 이상",
+      "salary_display": "연봉상승률 10% 이상",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력3년↑",
+      "employment_type": "정규직",
+      "deadline": "~ 01/04(월)",
+      "tags": [
+        "마케팅기획",
+        "기획MD",
+        "영업MD",
+        "식품가공"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "791cb4ecd03b"
     },
     {
       "platform": "잡코리아",
@@ -610,7 +1074,7 @@
       "salary_max_manwon": 0,
       "experience": "경력무관",
       "employment_type": "",
-      "deadline": "",
+      "deadline": "오늘 마감! 놓치지 마세요!",
       "tags": [
         "광고·홍보·전시",
         "채널관리자",
@@ -707,39 +1171,14 @@
       "job_id": "eaed664a698a"
     },
     {
-      "platform": "잡코리아",
-      "title": "(주)다름달음 영업관리본부 온라인마케팅경력 채용(안성근무)",
-      "company": "㈜다름달음",
-      "location": "경기 안성시",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50453412",
+      "platform": "사람인",
+      "title": "가전제품 콘텐츠 마케팅 직원채용 [평택본사]",
+      "company": "(주)캐로스컴퍼니",
+      "location": "경기전체 , 수원시 권선구 , 오산시 , 평택시 , 화성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55842481&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
       "regions": [
-        "안성"
-      ],
-      "salary_raw": "",
-      "salary_display": "회사내규 / 면접 후 결정",
-      "salary_annual_manwon": 0,
-      "salary_min_manwon": 0,
-      "salary_max_manwon": 0,
-      "experience": "경력3년↑",
-      "employment_type": "",
-      "deadline": "",
-      "tags": [
-        "식품가공",
-        "마케팅기획"
-      ],
-      "company_rating": null,
-      "is_core_marketing": true,
-      "posted_at": "",
-      "job_id": "e4bb7efa6682"
-    },
-    {
-      "platform": "잡코리아",
-      "title": "인플루언서/바이럴 마케팅 매니저",
-      "company": "COB(씨오비)",
-      "location": "충남 천안시",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50554517",
-      "regions": [
-        "천안"
+        "평택",
+        "오산"
       ],
       "salary_raw": "",
       "salary_display": "회사내규 / 면접 후 결정",
@@ -747,18 +1186,19 @@
       "salary_min_manwon": 0,
       "salary_max_manwon": 0,
       "experience": "경력무관",
-      "employment_type": "",
-      "deadline": "",
+      "employment_type": "정규직·계약직",
+      "deadline": "~ 12/31(목)",
       "tags": [
-        "광고·홍보·전시",
-        "AE(광고기획자)",
-        "온라인마케터",
-        "콘텐츠마케터"
+        "블로그마케팅",
+        "온라인마케팅",
+        "마케팅",
+        "콘텐츠마케팅",
+        "인플루언서마케팅"
       ],
       "company_rating": null,
       "is_core_marketing": true,
       "posted_at": "",
-      "job_id": "e9b1236c7fbd"
+      "job_id": "d4468716bad3"
     },
     {
       "platform": "인크루트",
@@ -782,12 +1222,412 @@
         "기술영업,",
         "전자·반도체",
         "채용시",
-        "(3일전 등록)"
+        "(4일전 등록)"
       ],
       "company_rating": null,
       "is_core_marketing": true,
       "posted_at": "",
       "job_id": "9552621d9581"
+    },
+    {
+      "platform": "사람인",
+      "title": "(주)원석종합건설 마케팅부 콘텐츠 마케터 채용",
+      "company": "(주)원석종합건설",
+      "location": "경기 평택시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55442328&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=8f250db6-e990-47e5-ad1e-9aa2f911501a",
+      "regions": [
+        "평택"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "~ 12/29(화)",
+      "tags": [
+        "마케팅기획",
+        "건설회사"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "a4169bacc4ca"
+    },
+    {
+      "platform": "사람인",
+      "title": "바이오 사업부 영업 및 마케팅 경력직 채용[KOSDAQ]",
+      "company": "(주)엘엠에스",
+      "location": "경기 평택시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55701033&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "평택"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력 2~10년",
+      "employment_type": "정규직",
+      "deadline": "~ 01/29(금)",
+      "tags": [
+        "영업마케팅",
+        "영업",
+        "영업관리",
+        "영업지원",
+        "IT영업"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "a4e5d72b22e1"
+    },
+    {
+      "platform": "사람인",
+      "title": "반도체 패키징 영업/마케팅 경력 채용",
+      "company": "(주)에이치비테크놀러지",
+      "location": "아산시 , 천안시 , 세종 세종특별자치시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708794&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "천안",
+        "아산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력12년↑",
+      "employment_type": "정규직",
+      "deadline": "~ 12/30(수)",
+      "tags": [
+        "마케팅기획",
+        "프로덕트마케팅",
+        "온라인마케팅",
+        "마케팅전략",
+        "마케팅"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "bed6d672b360"
+    },
+    {
+      "platform": "사람인",
+      "title": "[마케팅팀] 디지털 마케팅 및 디자인, 콘텐츠 제작 모집 공고",
+      "company": "(주)에스이에프코리아",
+      "location": "충남 아산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55836504&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "아산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "계약직·아르바이트",
+      "deadline": "~ 01/13(수)",
+      "tags": [
+        "마케팅",
+        "디지털마케팅",
+        "도료"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "550acf36837e"
+    },
+    {
+      "platform": "사람인",
+      "title": "[평택/주5일] 뷰티 인플루언서 서칭·SNS 마케팅 (정규직 전환)",
+      "company": "(주)쓰리에이치비",
+      "location": "경기 안성시 , 평택시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55743095&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "평택",
+        "안성"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "계약직",
+      "deadline": "~ 12/31(목)",
+      "tags": [
+        "마케팅",
+        "콘텐츠마케팅",
+        "인플루언서마케팅",
+        "바이럴마케팅",
+        "SNS"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "d724dc9874c6"
+    },
+    {
+      "platform": "사람인",
+      "title": "마케팅 담당 경력직 모집",
+      "company": "(주)신진에스엠",
+      "location": "경기 수원시 , 오산시 , 평택시 , 화성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55496536&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=16b5af2b-fe36-43e3-b845-bdca2d6bec91",
+      "regions": [
+        "평택",
+        "오산"
+      ],
+      "salary_raw": "연봉상승률 10% 이상",
+      "salary_display": "연봉상승률 10% 이상",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력 4~8년",
+      "employment_type": "정규직",
+      "deadline": "채용시",
+      "tags": [
+        "마케팅기획",
+        "마케팅",
+        "금속"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "05b10e9c9f01"
+    },
+    {
+      "platform": "사람인",
+      "title": "영업마케팅팀 기술영업 사원/대리 채용",
+      "company": "(주)서남",
+      "location": "경기 안성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55690380&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%ED%8F%89%ED%83%9D&searchType=search&paid_fl=n&search_uuid=8f250db6-e990-47e5-ad1e-9aa2f911501a",
+      "regions": [
+        "안성"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력 1~5년",
+      "employment_type": "정규직",
+      "deadline": "채용시",
+      "tags": [
+        "영업마케팅",
+        "영업",
+        "기술영업",
+        "신소재"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "21abeda476e2"
+    },
+    {
+      "platform": "사람인",
+      "title": "[쿨로아600] 뷰티 브랜드 마케팅 팀원(대리급) 채용",
+      "company": "(주)리센스메디컬",
+      "location": "경기전체 , 수원시 , 오산시 , 용인시 , 화성시 동탄구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55793349&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%98%A4%EC%82%B0&searchType=search&paid_fl=n&search_uuid=5c1188ee-ba55-4c42-a4ac-9d6faede5cc6",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력 3~6년",
+      "employment_type": "정규직",
+      "deadline": "~ 01/08(금)",
+      "tags": [
+        "SNS마케팅",
+        "CRM마케팅",
+        "온라인마케팅",
+        "퍼포먼스마케팅",
+        "마케팅전략"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "185510b9b5d9"
+    },
+    {
+      "platform": "사람인",
+      "title": "뷰티 이커머스 MD 팀장 경력 채용 (10~15년) - 마케팅본부",
+      "company": "(주)리센스메디컬",
+      "location": "경기전체 , 수원시 , 오산시 , 용인시 , 화성시 동탄구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55891333&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%98%A4%EC%82%B0&searchType=search&paid_fl=n&search_uuid=16f445da-6bdb-4f8a-9735-8e722ed25567",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력 10~15년",
+      "employment_type": "정규직",
+      "deadline": "~ 01/20(수)",
+      "tags": [
+        "결품관리",
+        "자사몰관리",
+        "이커머스",
+        "소셜커머스",
+        "오픈마켓"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "5ce0aa657c2c"
+    },
+    {
+      "platform": "사람인",
+      "title": "[로얄메이드] 디자인·브랜드 마케팅 및 택배 입출고 관리 담당",
+      "company": "(주)로얄메이드",
+      "location": "충남 아산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55656699&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "아산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "정규직",
+      "deadline": "오늘마감",
+      "tags": [
+        "블로그마케팅",
+        "SNS마케팅",
+        "온라인마케팅",
+        "마케팅전략",
+        "마케팅"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "c524639effb1"
+    },
+    {
+      "platform": "사람인",
+      "title": "[도솔메디 마케팅팀] 역량에 합당한 대우 받으실 인재 모십니다",
+      "company": "(주)도솔메디",
+      "location": "경기 평택시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55881581&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "평택"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력5년↑",
+      "employment_type": "정규직",
+      "deadline": "~ 01/17(일)",
+      "tags": [
+        "마케팅",
+        "병원마케팅",
+        "바이럴마케팅",
+        "광고캠페인",
+        "매체관리"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "f3bdc237965a"
+    },
+    {
+      "platform": "사람인",
+      "title": "(주)다름달음 온라인마케팅 상품기획·MD 경력 모집합니다.",
+      "company": "(주)다름달음",
+      "location": "경기 안성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55464707&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%88%EC%84%B1&searchType=search&paid_fl=n&search_uuid=0d1fe13d-c173-4785-9571-051020fcd5bd",
+      "regions": [
+        "안성"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력 5~15년",
+      "employment_type": "정규직",
+      "deadline": "~ 01/02(토)",
+      "tags": [
+        "온라인마케팅",
+        "온라인판매",
+        "온라인MD",
+        "식품가공"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "7e9d4aa78c3e"
+    },
+    {
+      "platform": "사람인",
+      "title": "광고영업 마케터 AE 모집(네이버/오늘의집/에이블리)",
+      "company": "(주)글루온",
+      "location": "경기 수원시 , 오산시 , 용인시 , 화성시 , 화성시 동탄구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55828144&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%98%A4%EC%82%B0&searchType=search&paid_fl=n&search_uuid=5c1188ee-ba55-4c42-a4ac-9d6faede5cc6",
+      "regions": [
+        "오산"
+      ],
+      "salary_raw": "연봉상승률 30% 이상",
+      "salary_display": "연봉상승률 30% 이상",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "계약직",
+      "deadline": "~ 01/13(수)",
+      "tags": [
+        "퍼포먼스마케팅",
+        "영업마케팅",
+        "광고마케팅",
+        "키워드광고",
+        "광고영업"
+      ],
+      "company_rating": null,
+      "is_core_marketing": true,
+      "posted_at": "",
+      "job_id": "b7eac122fcfb"
+    },
+    {
+      "platform": "사람인",
+      "title": "젊은건설사 본사 총괄팀장 모심",
+      "company": "유티종합건설(주)",
+      "location": "충남 아산시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55621144&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
+      "regions": [
+        "아산"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력",
+      "employment_type": "정규직",
+      "deadline": "~ 01/18(월)",
+      "tags": [
+        "마케팅",
+        "광고마케팅",
+        "총무",
+        "건설견적원",
+        "건축기사"
+      ],
+      "company_rating": null,
+      "is_core_marketing": false,
+      "posted_at": "",
+      "job_id": "c320f6438fc3"
     },
     {
       "platform": "잡코리아",
@@ -871,13 +1711,13 @@
       "job_id": "049c81ebd0e5"
     },
     {
-      "platform": "잡코리아",
-      "title": "[분양대행사] 현장 기획 대리,과장급 채용 (세종, 천안 경력직 우대)",
-      "company": "㈜아이디케이",
-      "location": "세종 외 2",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50575582",
+      "platform": "사람인",
+      "title": "[성창오토텍 안성] 원가기획팀/기획팀 채용",
+      "company": "(주)성창오토텍",
+      "location": "경기 안성시",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55874677&location=ts&searchword=%EB%A7%88%EC%BC%80%ED%8C%85+%EC%95%84%EC%82%B0&searchType=search&paid_fl=n&search_uuid=33f0764b-7dac-41ca-8d23-e7c75f291d95",
       "regions": [
-        "천안"
+        "안성"
       ],
       "salary_raw": "",
       "salary_display": "회사내규 / 면접 후 결정",
@@ -885,17 +1725,19 @@
       "salary_min_manwon": 0,
       "salary_max_manwon": 0,
       "experience": "경력무관",
-      "employment_type": "",
-      "deadline": "",
+      "employment_type": "정규직",
+      "deadline": "~ 01/17(일)",
       "tags": [
-        "부동산·중개·임대",
         "마케팅기획",
-        "분양매니저"
+        "원가관리",
+        "원가회계",
+        "재무기획",
+        "경영기획"
       ],
       "company_rating": null,
       "is_core_marketing": false,
       "posted_at": "",
-      "job_id": "18fc07913e63"
+      "job_id": "220ef82cd4e6"
     }
   ]
 }
