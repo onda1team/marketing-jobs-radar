@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 13:16 KST",
-  "updated_iso": "2026-12-30T13:16:23.659964+09:00",
+  "updated_at": "2026-12-31 13:27 KST",
+  "updated_iso": "2026-12-31T13:27:30.483500+09:00",
   "target_regions": [
     "천안",
     "아산",
@@ -8,19 +8,19 @@
     "안성",
     "오산"
   ],
-  "total": 29,
+  "total": 28,
   "salary_disclosed_count": 11,
   "top_salary_manwon": 5000,
-  "avg_salary_manwon": 3457,
+  "avg_salary_manwon": 3469,
   "region_counts": {
-    "천안": 12,
+    "천안": 11,
     "아산": 4,
     "평택": 5,
     "안성": 4,
     "오산": 4
   },
   "platform_counts": {
-    "잡코리아": 28,
+    "잡코리아": 27,
     "원티드": 1
   },
   "platform_errors": {},
@@ -137,15 +137,15 @@
       "title": "[오산점] 판매 · 매장 블로그 콘텐츠 운영 담당 채용",
       "company": "㈜골프프렌드 오산점",
       "location": "경기 오산시",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544448",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50620415",
       "regions": [
         "오산"
       ],
-      "salary_raw": "연봉 ~3,620만원",
-      "salary_display": "연 3,620만원",
-      "salary_annual_manwon": 3620,
-      "salary_min_manwon": 3620,
-      "salary_max_manwon": 3620,
+      "salary_raw": "연봉 ~3,750만원",
+      "salary_display": "연 3,750만원",
+      "salary_annual_manwon": 3750,
+      "salary_min_manwon": 3750,
+      "salary_max_manwon": 3750,
       "experience": "경력무관",
       "employment_type": "",
       "deadline": "",
@@ -158,7 +158,7 @@
       "company_rating": null,
       "is_core_marketing": false,
       "posted_at": "",
-      "job_id": "95e6eef4f876"
+      "job_id": "8bab47419303"
     },
     {
       "platform": "잡코리아",
@@ -281,7 +281,7 @@
       "salary_max_manwon": 2684,
       "experience": "경력무관",
       "employment_type": "",
-      "deadline": "",
+      "deadline": "오늘 마감! 놓치지 마세요!",
       "tags": [
         "쇼핑몰·오픈마켓·소셜커머스",
         "마케팅기획",
@@ -346,32 +346,6 @@
       "is_core_marketing": true,
       "posted_at": "",
       "job_id": "7ddc2553619b"
-    },
-    {
-      "platform": "잡코리아",
-      "title": "그레이프웍스 브랜드 콘텐츠 제작 크루 채용",
-      "company": "스튜디오 모티안",
-      "location": "충남 천안시",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50453244",
-      "regions": [
-        "천안"
-      ],
-      "salary_raw": "",
-      "salary_display": "회사내규 / 면접 후 결정",
-      "salary_annual_manwon": 0,
-      "salary_min_manwon": 0,
-      "salary_max_manwon": 0,
-      "experience": "경력무관",
-      "employment_type": "",
-      "deadline": "오늘 마감! 놓치지 마세요!",
-      "tags": [
-        "디자인·CAD",
-        "크리에이티브디렉터"
-      ],
-      "company_rating": null,
-      "is_core_marketing": true,
-      "posted_at": "",
-      "job_id": "c185a5955d65"
     },
     {
       "platform": "원티드",
@@ -483,34 +457,6 @@
     },
     {
       "platform": "잡코리아",
-      "title": "[판매장려금] 매장 판매 및 블로그 마케팅 직원 채용 [천안백석점]",
-      "company": "골프프렌드",
-      "location": "충남 천안시 외 5",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545565",
-      "regions": [
-        "천안"
-      ],
-      "salary_raw": "",
-      "salary_display": "회사내규 / 면접 후 결정",
-      "salary_annual_manwon": 0,
-      "salary_min_manwon": 0,
-      "salary_max_manwon": 0,
-      "experience": "경력무관",
-      "employment_type": "",
-      "deadline": "",
-      "tags": [
-        "스포츠·여가·레저",
-        "퍼포먼스마케터",
-        "매장관리자",
-        "스포츠강사"
-      ],
-      "company_rating": null,
-      "is_core_marketing": true,
-      "posted_at": "",
-      "job_id": "55ffb1f25687"
-    },
-    {
-      "platform": "잡코리아",
       "title": "[한국윤리인권연구원] 마케팅연구원 채용",
       "company": "㈜한국윤리인권연구원",
       "location": "경기 평택시 외 5",
@@ -553,7 +499,7 @@
       "salary_max_manwon": 0,
       "experience": "신입·경력",
       "employment_type": "",
-      "deadline": "",
+      "deadline": "오늘 마감! 놓치지 마세요!",
       "tags": [
         "전기·전자·제어",
         "퍼포먼스마케터",
@@ -811,6 +757,33 @@
       "is_core_marketing": false,
       "posted_at": "",
       "job_id": "049c81ebd0e5"
+    },
+    {
+      "platform": "잡코리아",
+      "title": "[분양대행사] 현장 기획 대리,과장급 채용 (세종, 천안 경력직 우대)",
+      "company": "㈜아이디케이",
+      "location": "세종 외 2",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50575582",
+      "regions": [
+        "천안"
+      ],
+      "salary_raw": "",
+      "salary_display": "회사내규 / 면접 후 결정",
+      "salary_annual_manwon": 0,
+      "salary_min_manwon": 0,
+      "salary_max_manwon": 0,
+      "experience": "경력무관",
+      "employment_type": "",
+      "deadline": "",
+      "tags": [
+        "부동산·중개·임대",
+        "마케팅기획",
+        "분양매니저"
+      ],
+      "company_rating": null,
+      "is_core_marketing": false,
+      "posted_at": "",
+      "job_id": "18fc07913e63"
     }
   ]
 }
